@@ -70,13 +70,11 @@ customer_tier = "platinum"
 # --- Judge companions ----------------------------------------------------------
 # Each judge listed here runs next to the judge it's keyed by, on every target
 # and [<config>.tools] table that lists that judge, with the same threshold and
-# ground truth. A row passes only if it passes both. The Gemini 4 Carbon copies
-# of the accuracy and coherence judges run beside the Sonnet 5 ones until further
-# notice, to compare the two judge models (issue #79). They need GOOGLE_API_KEY.
-# Remove an entry to stop running its companion.
+# ground truth. A row passes only if it passes both. Add an entry such as
+#   ci-judge-accuracy = ["ci-judge-accuracy-gemini"]
+# to run a companion. The Gemini 4 Carbon copies (issue #79) are off: they need
+# GOOGLE_API_KEY, and the Gemini free quota ran out.
 [judge_companions]
-ci-judge-accuracy = ["ci-judge-accuracy-gemini"]
-ci-judge-coherence = ["ci-judge-coherence-gemini"]
 
 [triage_agent]
 dataset = "triage_routing_dataset"
@@ -97,9 +95,9 @@ exclude_variations = ["jev-choice"]
 [account_agent]
 dataset = "account_agent_dataset"
 quick_dataset = "account_agent_dataset_quick"
-# gemini-4-carbon (issue #79) isn't served by any rule; listing it runs it next to
-# the served variation. It needs GOOGLE_API_KEY (ci_eval.py's Gemini handler).
-variations = ["gemini-4-carbon"]
+# gemini-4-carbon (issue #79) isn't run: the Gemini free quota ran out. To run it
+# next to the served variation again, add variations = ["gemini-4-carbon"] (it
+# needs GOOGLE_API_KEY, ci_eval.py's Gemini handler).
 judges = [
   { key = "ci-judge-accuracy", threshold = 0.8, ground_truth = "{{account_info}}" },
 ]
