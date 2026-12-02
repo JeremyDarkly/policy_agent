@@ -1,4 +1,4 @@
-"""get_ai_config and the AI metrics trackers, on the LaunchDarkly AI SDK 1.0.0 (launchdarkly-ai-server)."""
+"""get_ai_config and the AI metrics trackers, on the LaunchDarkly AI SDK 1.2.0 (launchdarkly-ai-server)."""
 
 import pytest
 from ldclient import Context

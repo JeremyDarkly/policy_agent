@@ -1613,7 +1613,7 @@ wheels = [
 
 [[package]]
 name = "launchdarkly-ai-langchain-agents"
-version = "1.0.0"
+version = "1.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "langchain" },
@@ -1625,14 +1625,14 @@ dependencies = [
     { name = "opentelemetry-api" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3d/76/5f80a48bf97fd4ad80b40533d993b77c2d123fc01b251a11f3b667910f79/launchdarkly_ai_langchain_agents-1.0.0.tar.gz", hash = "sha256:d2b4ca02bfaf72b58a8377334132e6cee48c84bb79f6c7a11da785ba731251c9", size = 72235, upload-time = "2026-10-30T21:40:41.737Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a1/fe/a7f4bac11b57e1fb29f80d538953de7b0b1cfe4ce2316fc6152e0d01c4e2/launchdarkly_ai_langchain_agents-1.0.2.tar.gz", hash = "sha256:3b632b16a9fcab4bb1b405cebec89f8c139c86b9e448f8719dafc7726d98ec49", size = 72978, upload-time = "2026-12-01T07:26:46.318Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0e/03/5e7ba376ca57e33931870d7e673f0c5d1ba6db3a89c29716d66d447aa84e/launchdarkly_ai_langchain_agents-1.0.0-py3-none-any.whl", hash = "sha256:f94f47cc287e63c976266f0e552a984f888d8026b341c55fdf0e5950bc4b1f5a", size = 31262, upload-time = "2026-10-30T21:40:40.839Z" },
+    { url = "https://files.pythonhosted.org/packages/3e/1a/64d556474b291b261cf71f6f8c69d7d1d9ef7250d559ecab9feb3ae11825/launchdarkly_ai_langchain_agents-1.0.2-py3-none-any.whl", hash = "sha256:12f3d36ecba5d6dca7b2895f7d20ac289e77fc94f158ff76baf7ae57c4afb0d3", size = 31368, upload-time = "2026-12-01T07:26:45.279Z" },
 ]
 
 [[package]]
 name = "launchdarkly-ai-langchain-messages"
-version = "1.0.0"
+version = "1.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "langchain-core" },
@@ -1640,47 +1640,47 @@ dependencies = [
     { name = "launchdarkly-ai-server" },
     { name = "opentelemetry-api" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/da/ef/d693e93f7fa25326151f4b761943d1f22f19532e91f85c363b81857bad5c/launchdarkly_ai_langchain_messages-1.0.0.tar.gz", hash = "sha256:0b3ce1c6705203849ab1a8f8bedffb59408af1e901980173ce0161c58993e09e", size = 53403, upload-time = "2026-10-30T21:40:37.686Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5b/b1/967272c9d021030cdd05ede66d8f7508a588440091e8566c14a995879a11/launchdarkly_ai_langchain_messages-1.1.1.tar.gz", hash = "sha256:9a3391db2ea0e6dbe7344fcbc061e557f0928f9a0670a469a3aa202152fec6f5", size = 56182, upload-time = "2026-12-01T07:26:48.099Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/f2/b385dae7d2df27c3023afdff2dddffc38a67e583ad13da079c11c11cab34/launchdarkly_ai_langchain_messages-1.0.0-py3-none-any.whl", hash = "sha256:e2bdb9643957cb373b92b951d87d13389683951e944fe4c117f440f998318f98", size = 24534, upload-time = "2026-10-30T21:40:36.886Z" },
+    { url = "https://files.pythonhosted.org/packages/56/b0/3b64f058c79c4d1b86b683fbe037f81144d98dd2755f234686354c511c52/launchdarkly_ai_langchain_messages-1.1.1-py3-none-any.whl", hash = "sha256:42ffbdf8ee0c21179e2123641a597e316cded5f35e2311e40ba343c72d0afa9a", size = 25145, upload-time = "2026-12-01T07:26:47.016Z" },
 ]
 
 [[package]]
 name = "launchdarkly-ai-openai-messages"
-version = "1.0.0"
+version = "1.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "launchdarkly-ai-server" },
     { name = "openai" },
     { name = "opentelemetry-api" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fb/35/d8e3629dffca2da72cee45b8f356b2711e2696ac7c8c7d0f64bc09b917e2/launchdarkly_ai_openai_messages-1.0.0.tar.gz", hash = "sha256:c79916735853ac86c5297174ba5d0249ad4462eeeccdbad6354c450a53c2b71e", size = 42336, upload-time = "2026-10-30T21:40:35.135Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/99/3a/553ba4a90ca3be918eee02fc55c625896d611e020f1471d06e8e93ebe320/launchdarkly_ai_openai_messages-1.1.0.tar.gz", hash = "sha256:6bb2bc59600ddbd8025670c319c151fa21b8c353009e836ae5280e29b8fea284", size = 44483, upload-time = "2026-11-12T20:32:11.008Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/57/99/5836156659aa434877bd8b4c7440193d00255be79e331c81f3cae628ca61/launchdarkly_ai_openai_messages-1.0.0-py3-none-any.whl", hash = "sha256:f5f2cdf6a694a232fe357af8f97ee5337cd320bfefafbc0496eb963f41ea9c7c", size = 17918, upload-time = "2026-10-30T21:40:34.178Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/a0/9beeee45f9d734093e6577751bd5f694c90c92c3c296c21d568bbc2b37df/launchdarkly_ai_openai_messages-1.1.0-py3-none-any.whl", hash = "sha256:4821611ec55b7f572a804d7f2d25397f7f52b09e89603f020edc990efca8ec3e", size = 18331, upload-time = "2026-11-12T20:32:09.881Z" },
 ]
 
 [[package]]
 name = "launchdarkly-ai-python"
-version = "1.0.0"
+version = "1.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "launchdarkly-ai-server" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c5/65/318fbf7202e0d100e4197450df020690c47b0a467f6b7d530ebaacb5aec4/launchdarkly_ai_python-1.0.0.tar.gz", hash = "sha256:7ecc91efddd64875d052e5467f6d51d0e631c816d74636ae3daf7f4c7c0a2b82", size = 7047, upload-time = "2026-10-30T21:40:31.711Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/48/2c/21c8d30c3689898cd428233dd7d4cb09edd1db03a546091d0c14cb17fe9a/launchdarkly_ai_python-1.1.0.tar.gz", hash = "sha256:c317e61fb37a1cede5d481e3b0551d2324c0e0f43aa48a05ee64add94360be7f", size = 7148, upload-time = "2026-11-12T20:32:05.009Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/28/bf/eab6dce61839176e4c0e05957f7e077a47e71f827c37bad4abbb0db575a9/launchdarkly_ai_python-1.0.0-py3-none-any.whl", hash = "sha256:69bdd6ca473b983142c6c0b18bf789a75ad6408c47ddafedf70f20d8fbbe6a44", size = 3116, upload-time = "2026-10-30T21:40:30.537Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/bc/ea2ddbfeb294b8e870dfc6c22ccb90cdf7ea96568fedb6b7cb189ec15bc2/launchdarkly_ai_python-1.1.0-py3-none-any.whl", hash = "sha256:69d29b2a57116f9ba84c31fac47c2391ffea47d2f6c110217fd716989c325a27", size = 3134, upload-time = "2026-11-12T20:32:04.199Z" },
 ]
 
 [[package]]
 name = "launchdarkly-ai-server"
-version = "1.0.0"
+version = "1.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "opentelemetry-api" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/34/36/f195554b78a7a5133a0e357c86e1d1ca86abbe993d287bdbe24b1c4d50e6/launchdarkly_ai_server-1.0.0.tar.gz", hash = "sha256:96aee683d5c7ec735e255d647c3d308e7df170a0c47472682458e98b7e6955d6", size = 499538, upload-time = "2026-10-30T21:41:08.044Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c4/a7/42d60d702a6245e92b357c28228d2467565f012b0d11710799afbebd5cfb/launchdarkly_ai_server-1.2.0.tar.gz", hash = "sha256:da7bb10d791430c95fa1386f56d1bbb6a3682141e13d490fc785cba8413c70cd", size = 536926, upload-time = "2026-12-01T07:27:10.353Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/eb/d9/b510a3dd300f78223ba3820dc50959e4ade77737f119d4ea7151daa8d32b/launchdarkly_ai_server-1.0.0-py3-none-any.whl", hash = "sha256:b4d69daeab54f59ab78740d52d2164b2ffaa51022c88a99e35ccd9af51852537", size = 219765, upload-time = "2026-10-30T21:41:06.92Z" },
+    { url = "https://files.pythonhosted.org/packages/69/ac/dec217a9edb6fe37a0478858414a31113ff282acca081a60b077301cad9b/launchdarkly_ai_server-1.2.0-py3-none-any.whl", hash = "sha256:77a79c740359cfd46329db0f33b6bafbf7840f1a5b8066f99f8e3c839b3417a6", size = 235677, upload-time = "2026-12-01T07:27:09.332Z" },
 ]
 
 [package.optional-dependencies]
@@ -2420,11 +2420,11 @@ notebook = [
 requires-dist = [
     { name = "langchain-aws", specifier = ">=1.0" },
     { name = "langchain-google-genai", specifier = ">=4.4.0" },
-    { name = "launchdarkly-ai-langchain-agents", specifier = "==1.0.0" },
-    { name = "launchdarkly-ai-langchain-messages", specifier = "==1.0.0" },
-    { name = "launchdarkly-ai-openai-messages", specifier = "==1.0.0" },
-    { name = "launchdarkly-ai-python", specifier = "==1.0.0" },
-    { name = "launchdarkly-ai-server", extras = ["otel"], specifier = "==1.0.0" },
+    { name = "launchdarkly-ai-langchain-agents", specifier = "==1.0.2" },
+    { name = "launchdarkly-ai-langchain-messages", specifier = "==1.1.1" },
+    { name = "launchdarkly-ai-openai-messages", specifier = "==1.1.0" },
+    { name = "launchdarkly-ai-python", specifier = "==1.1.0" },
+    { name = "launchdarkly-ai-server", extras = ["otel"], specifier = "==1.2.0" },
     { name = "launchdarkly-server-sdk", specifier = ">=9.20.0" },
     { name = "python-dotenv", specifier = ">=1.0" },
 ]

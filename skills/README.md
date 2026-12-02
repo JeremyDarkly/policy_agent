@@ -61,7 +61,7 @@ the skills as well. Do that after a rehearsal, so the live demo publishes v1, v2
 
 ## SDK status
 
-The notebook pins `launchdarkly-ai-server` 1.0.0, which has the skills API (`LaunchDarklySkillStore`, `get_skill`,
+The notebook pins `launchdarkly-ai-server` 1.2.0, which has the skills API (`LaunchDarklySkillStore`, `get_skill`,
 `write_skills`, `watch_skills`) in the package root. With `SKILL_SOURCE = "auto"`, skill content comes from the SDK's
 skill store, and the notebook falls back to the REST API when that store doesn't answer within 10 seconds. Set
 `SKILL_SOURCE = "sdk"` to fail instead of falling back. The pinned `skills` references are read from the served

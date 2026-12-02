@@ -1,7 +1,7 @@
 # Adding LaunchDarkly to an existing AI agent
 
 A routing agent that classifies customer messages, before and after adding the LaunchDarkly AI SDK
-(`launchdarkly-ai-server` 1.0.0). The change adds 26 lines and edits 5.
+(`launchdarkly-ai-server` 1.2.0). The change adds 26 lines and edits 5.
 
 - [`before.py`](before.py): model and prompt are hardcoded
 - [`after.py`](after.py): model and prompt come from the `triage_agent` AI Config, and each call reports its metrics
@@ -71,7 +71,7 @@ serves another provider needs that provider's handler package, such as `launchda
 ## Run it
 
 ```sh
-pip install boto3 launchdarkly-server-sdk launchdarkly-ai-server==1.0.0
+pip install boto3 launchdarkly-server-sdk launchdarkly-ai-server==1.2.0
 export LD_SDK_KEY=sdk-...
 python -c "from after import route; print(route('user-123', 'Someone used my card without permission'))"
 ```

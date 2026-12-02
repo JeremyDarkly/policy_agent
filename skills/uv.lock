@@ -999,28 +999,28 @@ wheels = [
 
 [[package]]
 name = "launchdarkly-ai-openai-messages"
-version = "1.0.0"
+version = "1.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "launchdarkly-ai-server" },
     { name = "openai" },
     { name = "opentelemetry-api" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fb/35/d8e3629dffca2da72cee45b8f356b2711e2696ac7c8c7d0f64bc09b917e2/launchdarkly_ai_openai_messages-1.0.0.tar.gz", hash = "sha256:c79916735853ac86c5297174ba5d0249ad4462eeeccdbad6354c450a53c2b71e", size = 42336, upload-time = "2026-10-30T21:40:35.135Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/99/3a/553ba4a90ca3be918eee02fc55c625896d611e020f1471d06e8e93ebe320/launchdarkly_ai_openai_messages-1.1.0.tar.gz", hash = "sha256:6bb2bc59600ddbd8025670c319c151fa21b8c353009e836ae5280e29b8fea284", size = 44483, upload-time = "2026-11-12T20:32:11.008Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/57/99/5836156659aa434877bd8b4c7440193d00255be79e331c81f3cae628ca61/launchdarkly_ai_openai_messages-1.0.0-py3-none-any.whl", hash = "sha256:f5f2cdf6a694a232fe357af8f97ee5337cd320bfefafbc0496eb963f41ea9c7c", size = 17918, upload-time = "2026-10-30T21:40:34.178Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/a0/9beeee45f9d734093e6577751bd5f694c90c92c3c296c21d568bbc2b37df/launchdarkly_ai_openai_messages-1.1.0-py3-none-any.whl", hash = "sha256:4821611ec55b7f572a804d7f2d25397f7f52b09e89603f020edc990efca8ec3e", size = 18331, upload-time = "2026-11-12T20:32:09.881Z" },
 ]
 
 [[package]]
 name = "launchdarkly-ai-server"
-version = "1.0.0"
+version = "1.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "opentelemetry-api" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/34/36/f195554b78a7a5133a0e357c86e1d1ca86abbe993d287bdbe24b1c4d50e6/launchdarkly_ai_server-1.0.0.tar.gz", hash = "sha256:96aee683d5c7ec735e255d647c3d308e7df170a0c47472682458e98b7e6955d6", size = 499538, upload-time = "2026-10-30T21:41:08.044Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c4/a7/42d60d702a6245e92b357c28228d2467565f012b0d11710799afbebd5cfb/launchdarkly_ai_server-1.2.0.tar.gz", hash = "sha256:da7bb10d791430c95fa1386f56d1bbb6a3682141e13d490fc785cba8413c70cd", size = 536926, upload-time = "2026-12-01T07:27:10.353Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/eb/d9/b510a3dd300f78223ba3820dc50959e4ade77737f119d4ea7151daa8d32b/launchdarkly_ai_server-1.0.0-py3-none-any.whl", hash = "sha256:b4d69daeab54f59ab78740d52d2164b2ffaa51022c88a99e35ccd9af51852537", size = 219765, upload-time = "2026-10-30T21:41:06.92Z" },
+    { url = "https://files.pythonhosted.org/packages/69/ac/dec217a9edb6fe37a0478858414a31113ff282acca081a60b077301cad9b/launchdarkly_ai_server-1.2.0-py3-none-any.whl", hash = "sha256:77a79c740359cfd46329db0f33b6bafbf7840f1a5b8066f99f8e3c839b3417a6", size = 235677, upload-time = "2026-12-01T07:27:09.332Z" },
 ]
 
 [[package]]
@@ -1392,8 +1392,8 @@ notebook = [
 
 [package.metadata]
 requires-dist = [
-    { name = "launchdarkly-ai-openai-messages", specifier = "==1.0.0" },
-    { name = "launchdarkly-ai-server", specifier = "==1.0.0" },
+    { name = "launchdarkly-ai-openai-messages", specifier = "==1.1.0" },
+    { name = "launchdarkly-ai-server", specifier = "==1.2.0" },
     { name = "launchdarkly-server-sdk", specifier = ">=9.20.0" },
     { name = "python-dotenv", specifier = ">=1.0" },
 ]
