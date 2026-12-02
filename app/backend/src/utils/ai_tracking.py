@@ -1,4 +1,4 @@
-"""AI Config metrics, sent as the LaunchDarkly AI SDK (``launchdarkly-ai-server`` 1.0.0) sends them.
+"""AI Config metrics, sent as the LaunchDarkly AI SDK (``launchdarkly-ai-server`` 1.2.0) sends them.
 
 The AI SDK records metrics itself when it calls the model (``config().invoke()``). This backend
 calls Bedrock, Azure AI Foundry and OpenAI through LangChain, runs its own tool loop and orchestrates

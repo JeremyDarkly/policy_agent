@@ -359,7 +359,7 @@ for name in ("LD_API_TOKEN", "LD_SDK_KEY", "OPENAI_API_KEY", "AWS_PROFILE"):
 # %% [markdown]
 # ## Step 3: Install
 #
-# This folder pins `launchdarkly-ai-server` 1.0.0. Inline datasets and `EvalTool` need 0.3.0 or later, and from 1.0.0
+# This folder pins `launchdarkly-ai-server` 1.2.0. Inline datasets and `EvalTool` need 0.3.0 or later, and from 1.0.0
 # the evaluations API is imported from the package root rather than `launchdarkly_ai_server.experimental`.
 #
 # ```sh
