@@ -62,9 +62,9 @@ Manual runs take three optional inputs:
      scored by the `ci-judge-accuracy` and `ci-judge-coherence` judges against each target's threshold. A variation
      with tools uses the target's `[<config>.tools]` dataset and judges instead: `ci-judge-tool-use` grades the
      tool trajectory against the row's `expected_tools`, and gives full marks to a control row that needs no tool
-     when no tool is called. Each accuracy and coherence judge (Claude Sonnet 5) is followed by a Gemini 4 Carbon
-     copy, `ci-judge-accuracy-gemini` and `ci-judge-coherence-gemini`, from `[judge_companions]` in
-     `ci_targets.toml`. A row has to pass both. The summary's "Rows each judge passed" table compares the two.
+     when no tool is called. `[judge_companions]` in `ci_targets.toml` can run a second judge beside each one (for
+     example the Gemini 4 Carbon copies, `ci-judge-accuracy-gemini` and `ci-judge-coherence-gemini`); a row then
+     has to pass both, and the summary's "Rows each judge passed" table compares them. No companions run now.
    - **Compares with `main`.** It matches rows to the downloaded results and lists the ones that newly fail and the
      ones that now pass.
 5. **Reports the results:**
